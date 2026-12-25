@@ -1,0 +1,33 @@
+{"question": "Why should I keep one portion of the data untouched until the very end?", "source": "data-splitting.md"}
+{"question": "My offline score was amazing but the live system is terrible, what might have gone wrong with preprocessing?", "source": "data-splitting.md"}
+{"question": "Which subset is used for picking hyperparameters?", "source": "data-splitting.md"}
+{"question": "The model does great on training examples but badly on new ones. What is this?", "source": "overfitting.md"}
+{"question": "How can I stop a network from memorising noise?", "source": "overfitting.md"}
+{"question": "Both errors are high, what does that indicate?", "source": "overfitting.md"}
+{"question": "For cancer screening, which measure matters most?", "source": "classification-metrics.md"}
+{"question": "Why is accuracy a bad idea when one class is rare?", "source": "classification-metrics.md"}
+{"question": "What combines precision and recall into one number?", "source": "classification-metrics.md"}
+{"question": "Which error measure punishes big mistakes harder?", "source": "regression-metrics.md"}
+{"question": "Can the coefficient of determination go below zero?", "source": "regression-metrics.md"}
+{"question": "How do I report average mistake in the same unit as the price?", "source": "regression-metrics.md"}
+{"question": "How can I get a more reliable score than a single split?", "source": "cross-validation.md"}
+{"question": "Is trying random parameter combinations better than trying all of them?", "source": "cross-validation.md"}
+{"question": "How should I split data that is ordered by time?", "source": "cross-validation.md"}
+{"question": "What is the difference between bagging many trees and adding them sequentially?", "source": "tree-ensembles.md"}
+{"question": "Do I need to scale features for a tree?", "source": "tree-ensembles.md"}
+{"question": "Which method fixes the errors of previous learners?", "source": "tree-ensembles.md"}
+{"question": "What happens if the step size is too big?", "source": "neural-networks.md"}
+{"question": "Which output activation should I use for ten classes?", "source": "neural-networks.md"}
+{"question": "How are weight updates computed in deep learning?", "source": "neural-networks.md"}
+{"question": "I only have a few hundred photos, how can I still train a good image classifier?", "source": "computer-vision.md"}
+{"question": "What do filters in the early layers detect?", "source": "computer-vision.md"}
+{"question": "Why do we shrink feature maps?", "source": "computer-vision.md"}
+{"question": "How do I choose the number of groups?", "source": "unsupervised.md"}
+{"question": "How can I plot data with many columns in 2D?", "source": "unsupervised.md"}
+{"question": "How do I segment customers without labels using centroids?", "source": "unsupervised.md"}
+{"question": "How can a chatbot answer from my own files without retraining?", "source": "rag-and-llms.md"}
+{"question": "What search method understands synonyms?", "source": "rag-and-llms.md"}
+{"question": "How do I reduce made-up answers from a language model?", "source": "rag-and-llms.md"}
+{"question": "Live data looks different from what the model learned on, what is that called?", "source": "mlops.md"}
+{"question": "How do I make my model run the same on any machine?", "source": "mlops.md"}
+{"question": "What tool records my experiment runs?", "source": "mlops.md"}

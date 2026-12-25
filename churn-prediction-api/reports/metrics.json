@@ -1,0 +1,50 @@
+{
+  "rows": 7043,
+  "train_rows": 5634,
+  "test_rows": 1409,
+  "churn_rate": 0.2653698707936959,
+  "cross_validation": {
+    "baseline": {
+      "cv_roc_auc": 0.5,
+      "cv_pr_auc": 0.2653532460941748
+    },
+    "logistic_regression": {
+      "cv_roc_auc": 0.846149025453707,
+      "cv_pr_auc": 0.6614931439626843
+    },
+    "random_forest": {
+      "cv_roc_auc": 0.8451781970096969,
+      "cv_pr_auc": 0.6585600830913179
+    },
+    "hist_gradient_boosting": {
+      "cv_roc_auc": 0.8476814669291862,
+      "cv_pr_auc": 0.6679285859973014
+    }
+  },
+  "best_model": "hist_gradient_boosting",
+  "threshold": 0.29,
+  "test": {
+    "roc_auc": 0.8442984835567957,
+    "pr_auc": 0.6609237785925597,
+    "precision": 0.5305755395683454,
+    "recall": 0.7887700534759359,
+    "f1": 0.6344086021505376
+  },
+  "test_at_0.50": {
+    "roc_auc": 0.8442984835567957,
+    "pr_auc": 0.6609237785925597,
+    "precision": 0.6700680272108843,
+    "recall": 0.5267379679144385,
+    "f1": 0.5898203592814372
+  },
+  "confusion_matrix": [
+    [
+      774,
+      261
+    ],
+    [
+      79,
+      295
+    ]
+  ]
+}
